@@ -1,0 +1,22 @@
+# Local Bates Exhibit Binder
+
+> 100% browser-local WebAssembly Bates stamping, Exhibit A/B/C cover sheet generation, clickable Table of Contents, PDF outline bookmarks, and court-ready PDF binder assembly with zero server uploads.
+
+Publisher: Firmbinder LLC (https://firmbinder.com) | Support: support@firmbinder.com
+Architecture: 100% local-first on-device storage (zero cloud uploads).
+
+## Core Pages
+- Home: https://bates.firmbinder.com/
+- Interactive Local Workspace: https://bates.firmbinder.com/app/
+- Pricing: https://bates.firmbinder.com/pricing/
+- Privacy Policy: https://bates.firmbinder.com/privacy/
+- Terms of Service: https://bates.firmbinder.com/terms/
+- Support: https://bates.firmbinder.com/support/
+
+## Guides
+- https://bates.firmbinder.com/guides/how-to-bates-stamp-pdf-exhibits-offline/
+- https://bates.firmbinder.com/guides/court-exhibit-cover-sheet-format-guide/
+- https://bates.firmbinder.com/guides/bates-numbering-best-practices-family-law/
+- https://bates.firmbinder.com/guides/merge-pdfs-clickable-table-of-contents-court/
+- https://bates.firmbinder.com/guides/preserve-attorney-client-privilege-local-wasm-pdf/
+- https://bates.firmbinder.com/guides/pro-se-litigant-exhibit-binder-checklist/
